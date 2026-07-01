@@ -8,7 +8,17 @@
 
 An immersive, hardware-accelerated 3D developer portfolio website built using **React**, **Three.js**, **React Three Fiber (R3F)**, and **GSAP animations**. Includes a fully animated character scene, interactive project carousels, custom physics, and ultra-smooth scroll transitions.
 
-![Portfolio Screenshot](public/images/acds.png)
+---
+
+## 📸 Preview
+
+<p align="center">
+  <img src="public/images/preview_hero.png" alt="Hero Section — 3D Character" width="100%" />
+</p>
+
+<p align="center">
+  <img src="public/images/preview_whatido.png" alt="What I Do Section — 3D Desk Scene" width="100%" />
+</p>
 
 ---
 
