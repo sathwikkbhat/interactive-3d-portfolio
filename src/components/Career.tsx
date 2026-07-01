@@ -74,7 +74,11 @@ const Career = () => {
             <p>
               Running a growing DSA &amp; programming education community on Instagram.
               Creating content focused on building real problem-solving intuition —
-              not pattern memorization. 100+ DSA problems solved across LeetCode &amp; GFG.
+              not pattern memorization.
+              <br />
+              • <strong>200+ DSA problems solved</strong> across LeetCode &amp; GeeksforGeeks.
+              <br />
+              • <strong>1000+ aptitude questions</strong> practiced.
             </p>
           </div>
 
